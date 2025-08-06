@@ -1,0 +1,11 @@
+sku,supplier,supplier_lead_time_days,safety_stock_level,min_order_quantity
+A1-B02-C01,Supplier_2,20,26,25
+A1-B02-C02,Supplier_3,12,15,50
+A1-B02-C03,Supplier_1,8,16,25
+A1-B02-C04,Supplier_2,8,14,50
+A1-B02-C05,Supplier_3,10,25,25
+A1-B02-C06,Supplier_1,18,21,50
+A1-B02-C07,Supplier_2,12,25,25
+A1-B02-C08,Supplier_3,20,13,50
+A1-B02-C09,Supplier_1,15,16,25
+A1-B02-C10,Supplier_2,20,23,50
